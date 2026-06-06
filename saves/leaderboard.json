@@ -1,0 +1,5 @@
+[
+  { "PlayerName": "Майстер", "Level": 15, "Rating": 1520, "Wins": 87, "TotalGames": 120, "Badge": "🥇 Золото" },
+  { "PlayerName": "Приклад", "Level": 6,  "Rating": 1175, "Wins": 15, "TotalGames": 25,  "Badge": "🥈 Срібло" },
+  { "PlayerName": "Новачок", "Level": 2,  "Rating": 1020, "Wins": 4,  "TotalGames": 8,   "Badge": "🥉 Бронза" }
+]
